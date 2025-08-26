@@ -1,0 +1,72 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background: blanchedalmond;
+  color: #333;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+.quiz, .carousel, .api {
+  margin: 30px auto;
+  max-width: 600px;
+  padding: 20px;
+  background:white;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.quiz ul {
+  list-style: none;
+  padding: 0;
+}
+
+.quiz li {
+  background: #e0e0e0;
+  margin: 8px 0;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.quiz li:hover {
+  background: #c0dfff;
+}
+
+#result {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.slider {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.images {
+  display: flex;
+  overflow: hidden;
+  width: 300px;
+}
+
+.images img {
+  min-width: 300px;
+  transition: transform 0.5s ease;
+}
+
+button.prev, button.next {
+  font-size: 2rem;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.api button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  cursor: pointer;
+}
